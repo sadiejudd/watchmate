@@ -1,1 +1,1 @@
-web: gunicorn watchmate
+web: gunicorn watchmate.wsgi
